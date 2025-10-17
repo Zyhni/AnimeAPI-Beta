@@ -1,0 +1,6 @@
+@ScrapeOtakudesu_HostAddress = http://localhost:5293
+
+GET {{ScrapeOtakudesu_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
